@@ -1,10 +1,14 @@
 <?php
 
 /*
-Plugin Name: WP Realtime Sitemap
-Plugin URI: http://goo.gl/ri9xU
+Plugin Name: WP Realtime Sitemap (Afterware maintained)
+Plugin URI: https://afterware.io/plugins/wp-realtime-sitemap
 Description: Adds a sitemap to your Wordpress blog that is always up-to-date. Add `[wp-realtime-sitemap]` to any page or post and the site map will be added there. Use Settings->WP Realtime Sitemap to set options.
-Version: 1.5.7
+Version: 1.5.7.1
+Afterware Changes: Modified by Afterware on 2026-11-17.
+Update URI: https://updates.afterware.io/wp-realtime-sitemap
+Requires at least: 6.8.3
+Requires PHP: 8.3.28
 Author: Daniel Tweedy
 Author URI: http://goo.gl/jdOfL
 License: GPL2
@@ -1514,12 +1518,6 @@ if (!class_exists('WPRealtimeSitemap')) {
 		<div style="width:450px; height: 194px; border:1px solid #dddddd; background:#fff; padding:20px 20px; float: left;">
 			<h3 style="margin:0; padding:0;"><?php _e('Donate with PayPal', 'wp-realtime-sitemap'); ?></h3>
 			<p><?php echo sprintf(esc_attr__('If you like this plugin and find it useful, help keep this plugin free and actively developed by clicking the %s button or send me a gift from my %s. Also dont forget to follow me on %s.', 'wp-realtime-sitemap'), '<a href="http://goo.gl/ddoa5" title="' . __('Donate with PayPal', 'wp-realtime-sitemap') . '">' . __('donate', 'wp-realtime-sitemap') . '</a>', '<a href="http://goo.gl/yrM92" title="' . __('Amazon WishList', 'wp-realtime-sitemap') . '">' . __('Amazon WishList', 'wp-realtime-sitemap') . '</a>', '<a href="http://goo.gl/gxzzu" title="' . __('Twitter', 'wp-realtime-sitemap') . '">' . __('Twitter', 'wp-realtime-sitemap') . '</a>'); ?></p>
-			<map name="donatemap">
-				<area border="1" shape="rect" coords="0,0,108,54" href="http://goo.gl/ddoa5" alt="<?php _e('Donate with PayPal', 'wp-realtime-sitemap'); ?>" />
-				<area border="1" shape="rect" coords="113,0,221,54" href="http://goo.gl/yrM92" alt="<?php _e('Amazon WishList', 'wp-realtime-sitemap'); ?>" />
-				<area border="1" shape="rect" coords="226,0,334,54" href="http://goo.gl/gxzzu" alt="<?php _e('Twitter', 'wp-realtime-sitemap'); ?>" />
-			</map>
-			<img border="1" src="<?php echo $this->plugin_base_url; ?>/images/donate.jpg" usemap="#donatemap" />
 		</div>
 
 		<br style="clear: both;" />

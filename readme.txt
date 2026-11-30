@@ -1,14 +1,17 @@
 === WP Realtime Sitemap ===
+Requires PHP: 8.3.28
 Contributors: Rincewind
 Donate link: http://goo.gl/mmUuGj
 Tags: seo, navigation, site, map, sitemap, sitemaps, posts, pages, custom, post, types, wpmu, wpml, wordpress, multisite, multiuser, bilingual, i18n, l10n, language, multilanguage, multilingual, translation, qtranslate
-Requires at least: 3.0
-Tested up to: 4.8
-Stable tag: 1.5.7
+Requires at least: 6.8.3
+Tested up to: 7.1.5
+Stable tag: 1.5.7.1
 
 A sitemap plugin to make it easier for your site to show all your pages, posts, archives, categories and tags in an easy to read format.
 
 == Description ==
+
+Afterware updated this readme on 2026-11-17. This is an independent Afterware-maintained fork. It is not endorsed by or affiliated with the original author.
 
 A sitemap plugin to make it easier for your site to show all your pages, posts, archives, categories and tags in an easy to read format without any need for template modification or HTML/PHP knowledge in a page.
 
@@ -84,7 +87,7 @@ You can call it whatever you like. I would suggest you call it Site Map.
 
 = I have some pages that I need but are to be hidden and not on the sitemap =
 
-My plugin only shows posts and pages that have the status as published, so if you wish to have a post of page be published but not to be shown, change its status to &quot;privately published&quot; and it will disappear off the sitemap, you can do this easily when editing a post/page with the Publish box on the left hand side, I have included a screenshot to show what to set this box to.  You can also exclude by ID now in the settings.
+My plugin only shows posts and pages that have the status as published, so if you wish to have a post of page be published but not to be shown, change its status to &quot;privately published&quot; and it will disappear off the sitemap, you can do this easily when editing a post/page with the Publish box on the left hand side.  You can also exclude by ID now in the settings.
 
 = I cant get the other short code options to work =
 
@@ -97,12 +100,6 @@ This method is no longer supported, please use the shortcode `[wp-realtime-sitem
 = Is there a PHP code so I can add it to a PHP template file? =
 
 This method is no longer supported, please use the shortcode `[wp-realtime-sitemap]` instead in a page or a post, please see the [Installation](http://goo.gl/bRO8F "Installation") tab for further help.
-
-== Screenshots ==
-
-1. Settings page in the admin area.
-2. Output as displayed on Twenty Ten theme.
-3. How to hide a post and/or page off the sitemap using the published privately option in WordPress.
 
 == Examples ==
 
